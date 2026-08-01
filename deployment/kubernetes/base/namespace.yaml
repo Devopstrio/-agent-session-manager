@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: agent-session-manager
+  labels:
+    name: agent-session-manager
+    app.kubernetes.io/managed-by: devopstrio

@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agent-session-manager
+  namespace: agent-session-manager
+  labels:
+    app: agent-session-manager
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: agent-session-manager
+  template:
+    metadata:
+      labels:
+        app: agent-session-manager
+    spec:
+      containers:
+        - name: agent-session-manager
+          image: devopstrio/agent-session-manager:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: agent-session-manager-config
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "2048Mi"
