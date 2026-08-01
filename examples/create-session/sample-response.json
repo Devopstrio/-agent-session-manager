@@ -1,0 +1,12 @@
+{
+  "session_id": "sess-202",
+  "agent_id": "agent-beta",
+  "user_id": "user-88",
+  "messages": [],
+  "metadata": {
+    "tenant": "enterprise-a",
+    "channel": "slack"
+  },
+  "created_at": 1700000000.0,
+  "last_accessed_at": 1700000000.0
+}

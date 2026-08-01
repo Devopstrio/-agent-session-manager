@@ -1,0 +1,7 @@
+{
+  "session_id": "sess-202",
+  "original_message_count": 15,
+  "compacted_message_count": 10,
+  "tokens_saved_estimate": 225,
+  "summary": "Compacted 5 historical messages into context summary."
+}

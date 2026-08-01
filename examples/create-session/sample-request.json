@@ -1,0 +1,9 @@
+{
+  "session_id": "sess-202",
+  "agent_id": "agent-beta",
+  "user_id": "user-88",
+  "initial_metadata": {
+    "tenant": "enterprise-a",
+    "channel": "slack"
+  }
+}
