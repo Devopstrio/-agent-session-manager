@@ -1,0 +1,5 @@
+flowchart TD
+    GitPush["Git Commit Push"] --> CI["GitHub Actions CI Pipeline"]
+    CI --> Test["Pytest Test Suite"]
+    Test --> Build["Docker Container Build"]
+    Build --> Deploy["Kubernetes / OpenTofu Deployment"]

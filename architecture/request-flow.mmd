@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant Worker as Agent Execution Worker
+    participant LockMgr as Session Lock Manager
+    participant Store as Session Store
+    participant Compactor as Context Compactor
+
+    Worker->>LockMgr: Acquire Session Lock (session_id="sess-001")
+    LockMgr-->>Worker: Lock Granted (acquired=true)
+    Worker->>Store: Append Conversation Message
+    Store->>Compactor: Compact Context History
+    Compactor-->>Store: History Summarized (Tokens Saved)
+    Worker->>LockMgr: Release Session Lock (session_id="sess-001")
+    LockMgr-->>Worker: Lock Released

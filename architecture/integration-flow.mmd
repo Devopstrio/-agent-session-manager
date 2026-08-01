@@ -1,0 +1,4 @@
+graph LR
+    SessionManager["agent-session-manager"] --> LifecycleManager["agent-lifecycle-manager"]
+    SessionManager --> AgentOps["enterprise-agentops"]
+    SessionManager --> Orchestrator["multi-agent-orchestrator"]

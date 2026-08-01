@@ -1,0 +1,5 @@
+graph TD
+    ClientAgents["Multi-Agent Fleet Runtime"] --> SessionStore["Distributed Agent Session Store"]
+    ClientAgents --> LockManager["Session Distributed Concurrency Lock Manager"]
+    SessionStore --> ContextCompactor["Context History Compaction Engine"]
+    SessionStore --> Cache["Redis Distributed Session Cache"]
