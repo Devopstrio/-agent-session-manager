@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  agent-session-manager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - ENVIRONMENT=development
+      - LOG_LEVEL=DEBUG
+      - PORT=8080
+      - SESSION_TTL_SECONDS=3600
