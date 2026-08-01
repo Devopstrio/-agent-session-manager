@@ -1,0 +1,4 @@
+# Codeowners for agent-session-manager
+*         @Devopstrio/agent-session-manager-team
+/src/     @Devopstrio/python-architects
+/terraform/ @Devopstrio/platform-team
